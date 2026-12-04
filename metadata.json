@@ -1,0 +1,6 @@
+{
+  "name": "Surat Pernyataan Digital — Kawan Lama Group",
+  "description": "Aplikasi pengisian, penandatanganan digital, pengarsipan, dan ekspor PDF/PNG untuk formulir Surat Pernyataan F-SS2.3-03 (00) Kawan Lama Group.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
